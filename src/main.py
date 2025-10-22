@@ -15,7 +15,7 @@ def main():
     seed_contacts()
 
     print("\n Seeding interactions...")
-    seed_interactions
+    seed_interactions()
     
     print("\n All data seeded successfully!")
 

@@ -1,6 +1,6 @@
-from ..core.models import Company
+from core.models import Company
 from sqlmodel import Session
-from ..core.database import engine
+from core.database import engine
 
 def seed_companies():
     companies_to_insert = [
